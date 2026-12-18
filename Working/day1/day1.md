@@ -2169,3 +2169,27 @@
 ✻ Crunched for 3m 20s · done 12:54 AM
 
 ※ recap: You're learning RAG in plain Python, and Day 1's ten embedding concepts are done, with revision notes saved in the project root. Next, you write `day1/embeddings.py` yourself while I review and give hints. (turn off recaps in /config)
+
+
+
+
+
+
+
+
+
+
+
+from day2, we have 609 chunks as list of dictionaries, they have their own fields. in concept1 of day3, according to you, we have:
+  embeddings: a 2D NumPy array of shape (609, 384), where each number is a 32-bit float (float32). what does it mean by float32? does
+  each number in 384 numbers of a vector takes 4 bytes? the size overhead part is not clear here: for a chunk vector, we have 384 numbers
+  each looking like -0.04128931, what does this mean: "In JSON, a number like -0.04128931 is stored as text characters (~10–12 bytes per
+  number)." what do you mean by text characters here? how does it become ~10-12 bytes?  do we store this chunk vector in the JSON file as
+  key-val pair for each chunk? are these chunks stores in chunk.jsonl file?   in this: " In raw binary float32,
+    every number is always 4 bytes. For 609 chunks × 384 floats, binary takes 609 × 384 × 4 ≈ 935 KB, while JSON text takes roughly 3× as
+    much—and at 100,000 chunks, ~153 MB of binary becomes ~500 MB of text.", what is raw binary? you calculated that if every number
+  takes 4 bytes, then total storage required is 935KB, then what does this mean: binary float32,
+      every number is always 4 bytes. For 609 chunks × 384 floats, binary takes 609 × 384 × 4 ≈ 935 KB, while JSON text takes roughly 3×
+  as
+      much—and at 100,000 chunks, ~153 MB of binary becomes ~500 MB of text.? where did 3x, 153MB, 500MB come from.  all these have
+  become total mess and confusion.

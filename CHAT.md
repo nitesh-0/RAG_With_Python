@@ -4571,3 +4571,10 @@
 ✻ Worked for 2m 35s · done Sunday 11:37 PM
 
 ※ recap: You're learning RAG in plain Python, and the Day 2 build is written and tested. Next, run `uv run python day2/chunking.py` from `Working/` and note the bad-chunk counts and a few examples in `notes.md` before Day 3.
+
+
+great, as you know before moving on to building part(coding), as you know we prepare a revision note for the concepts of each day.
+  similarlt for day3 as well, we need to prepare a revision note. for reference go through day 1 and 2 revision notes here:
+  /home/nitesh-sah/Nitesh_Sah/Development/self_learnings/figuring_out/Working/day1/Day1_Embeddings_Revision_Notes.pdf,
+  /home/nitesh-sah/Nitesh_Sah/Development/self_learnings/figuring_out/Working/day2/Day2_Chunking_Revision_Notes.pdf. now prepare a
+  similar revision note for day3 as well based on the concepts of day3 as we learned here

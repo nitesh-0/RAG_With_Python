@@ -44,8 +44,7 @@ def embed_chunks(chunks, model, batch_size=32):
 # --- 2. Save index to disk --------------------------------------------------
 def save_index(chunks, embeddings, out_dir=OUT_DIR):
     """Save aligned embeddings.npy and chunks.jsonl in out_dir.
-    Row i of embeddings.npy must match line i of chunks.jsonl.
-    """
+    Row i of embeddings.npy must match line i of chunks.jsonl."""
     assert len(chunks) == embeddings.shape[0], "chunk count and vector rows must match"
 
     emb_path = out_dir / "embeddings.npy"

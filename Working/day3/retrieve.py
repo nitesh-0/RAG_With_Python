@@ -45,6 +45,7 @@ def search(query, model, embeddings, chunks, k=5):
     # (N, 384) @ (384,) -> (N,) cosine scores because all vectors have length 1.
     scores = embeddings @ query_vec
     best_indices = np.argsort(scores)[::-1][:k]
+    print(best_indices)
 
     results = []
     for idx in best_indices:

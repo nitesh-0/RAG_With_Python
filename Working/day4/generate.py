@@ -1,10 +1,6 @@
 """Day 4: Generation — format retrieved chunks into a grounded prompt, call Gemini, and log every prompt.
-
-Run from the Working folder:
-    uv run python day4/generate.py
-
-Full version with explanations and experiments: Learning/day4/generate.py
-"""
+Run from the Working folder: uv run python day4/generate.py
+Full version with explanations and experiments: Learning/day4/generate.py"""
 
 import json
 import re

@@ -155,7 +155,7 @@ if __name__ == "__main__":
     sample_queries = [
         "How do I undo my most recent database migration in Alembic?",
         "How do I keep Postgres data when a Docker container is deleted?",
-        "What does the -v flag do in docker compose down -v?",
+        "Why do LLMs answer worse when important facts sit in the middle of a prompt?",
         "How do I configure a Kubernetes Ingress with TLS certificates?",
     ]
 

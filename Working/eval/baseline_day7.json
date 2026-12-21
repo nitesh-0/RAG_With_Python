@@ -1,0 +1,469 @@
+{
+  "n_in_scope": 31,
+  "n_chunks": 304,
+  "metrics": {
+    "hit@1": 0.4516,
+    "hit@3": 0.6774,
+    "hit@5": 0.7419,
+    "hit@10": 0.8387
+  },
+  "mrr@10": 0.5829,
+  "by_category": {
+    "paraphrased": {
+      "count": 10,
+      "hit@5": 0.7,
+      "mrr": 0.5
+    },
+    "exact_command": {
+      "count": 6,
+      "hit@5": 0.8333,
+      "mrr": 0.5988
+    },
+    "factual": {
+      "count": 12,
+      "hit@5": 0.9167,
+      "mrr": 0.7778
+    },
+    "multi_file": {
+      "count": 3,
+      "hit@5": 0.0,
+      "mrr": 0.0476
+    }
+  },
+  "details": [
+    {
+      "id": 1,
+      "category": "paraphrased",
+      "question": "How do I revert my most recent schema change?",
+      "rank": 6,
+      "rr": 0.1667,
+      "top5_ids": [
+        "DB_Migrations_Alembic_Revision_Notes.md:0",
+        "DB_Migrations_Alembic_Revision_Notes.md:1",
+        "authentication-skill.md:9",
+        "DB_Migrations_Alembic_Revision_Notes.md:10",
+        "DB_Migrations_Alembic_Revision_Notes.md:16"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "paraphrased",
+      "question": "How can I expose a private object briefly without opening the whole bucket?",
+      "rank": 2,
+      "rr": 0.5,
+      "top5_ids": [
+        "MinIO_Revision_Notes.md:6",
+        "MinIO_Revision_Notes.md:8",
+        "MinIO_Revision_Notes.md:2",
+        "MinIO_Revision_Notes.md:7",
+        "Docker_Revision_Notes.md:11"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "paraphrased",
+      "question": "Why do LLMs struggle to find a fact buried inside a huge prompt?",
+      "rank": null,
+      "rr": 0.0,
+      "top5_ids": [
+        "3_Lost_in_the_middle.md:0",
+        "1_Overview.md:0",
+        "3_Lost_in_the_middle.md:11",
+        "3_Lost_in_the_middle.md:10",
+        "3_Lost_in_the_middle.md:8"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "paraphrased",
+      "question": "How do I prevent losing my database tables when I recreate the Postgres container?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "Docker_Quick_Reference_1.md:15",
+        "Docker_Quick_Reference_1.md:16",
+        "Docker_Revision_Notes.md:16",
+        "Docker_Revision_Notes.md:15",
+        "Docker_Quick_Reference_1.md:14"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "paraphrased",
+      "question": "How do I track an existing table in Alembic without running CREATE TABLE again?",
+      "rank": 3,
+      "rr": 0.3333,
+      "top5_ids": [
+        "DB_Migrations_Alembic_Revision_Notes.md:15",
+        "DB_Migrations_Alembic_Revision_Notes.md:11",
+        "DB_Migrations_Alembic_Revision_Notes.md:6",
+        "DB_Migrations_Alembic_Revision_Notes.md:5",
+        "DB_Migrations_Alembic_Revision_Notes.md:2"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "paraphrased",
+      "question": "Why does the Transformer put key and query dot products through scaling before softmax?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "attention.md:16",
+        "attention.md:14",
+        "attention.md:15",
+        "attention.md:20",
+        "2_Attention_degradation.md:2"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "paraphrased",
+      "question": "Why does adding thousands of unrelated tokens drown out one useful word in attention?",
+      "rank": null,
+      "rr": 0.0,
+      "top5_ids": [
+        "2_Attention_degradation.md:0",
+        "attention.md:31",
+        "2_Attention_degradation.md:1",
+        "1_Overview.md:4",
+        "2_Attention_degradation.md:3"
+      ]
+    },
+    {
+      "id": 8,
+      "category": "paraphrased",
+      "question": "How does a server skip redoing work for an identical opening prompt across different requests?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:32",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:9",
+        "authentication-skill.md:4",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:10",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:28"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "paraphrased",
+      "question": "How do you swap MinIO for AWS S3 in production without rewriting storage code?",
+      "rank": 2,
+      "rr": 0.5,
+      "top5_ids": [
+        "MinIO_Revision_Notes.md:0",
+        "MinIO_Revision_Notes.md:14",
+        "MinIO_Revision_Notes.md:7",
+        "MinIO_Revision_Notes.md:4",
+        "MinIO_Revision_Notes.md:13"
+      ]
+    },
+    {
+      "id": 10,
+      "category": "paraphrased",
+      "question": "How do we detect a stolen refresh token being played back after rotation?",
+      "rank": 2,
+      "rr": 0.5,
+      "top5_ids": [
+        "authentication-skill.md:70",
+        "authentication-skill.md:79",
+        "authentication-skill.md:66",
+        "authentication-skill.md:4",
+        "authentication-skill.md:39"
+      ]
+    },
+    {
+      "id": 11,
+      "category": "exact_command",
+      "question": "What does uv run alembic downgrade -1 do?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "DB_Migrations_Alembic_Revision_Notes.md:12",
+        "DB_Migrations_Alembic_Revision_Notes.md:17",
+        "DB_Migrations_Alembic_Revision_Notes.md:13",
+        "DB_Migrations_Alembic_Revision_Notes.md:10",
+        "DB_Migrations_Alembic_Revision_Notes.md:11"
+      ]
+    },
+    {
+      "id": 12,
+      "category": "exact_command",
+      "question": "What does docker compose down -v delete vs docker compose down?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "Docker_Quick_Reference_1.md:12",
+        "Docker_Revision_Notes.md:15",
+        "Docker_Quick_Reference_1.md:10",
+        "Docker_Revision_Notes.md:12",
+        "Docker_Revision_Notes.md:25"
+      ]
+    },
+    {
+      "id": 13,
+      "category": "exact_command",
+      "question": "When does the API return 401 SESSION_REVOKED_SUSPICIOUS?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "authentication-skill.md:55",
+        "authentication-skill.md:19",
+        "authentication-skill.md:58",
+        "authentication-skill.md:4",
+        "authentication-skill.md:76"
+      ]
+    },
+    {
+      "id": 14,
+      "category": "exact_command",
+      "question": "What does uv run alembic current show?",
+      "rank": 4,
+      "rr": 0.25,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:3",
+        "DB_Migrations_Alembic_Revision_Notes.md:17",
+        "Docker_Revision_Notes.md:2",
+        "DB_Migrations_Alembic_Revision_Notes.md:13",
+        "Docker_Quick_Reference_1.md:1"
+      ]
+    },
+    {
+      "id": 15,
+      "category": "exact_command",
+      "question": "What does docker volume rm pgdata do?",
+      "rank": 5,
+      "rr": 0.2,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:20",
+        "Docker_Quick_Reference_1.md:14",
+        "Docker_Quick_Reference_1.md:15",
+        "Docker_Revision_Notes.md:21",
+        "Docker_Revision_Notes.md:22"
+      ]
+    },
+    {
+      "id": 16,
+      "category": "exact_command",
+      "question": "Why does HTTPBearer use auto_error=False in app/core/dependencies.py?",
+      "rank": 7,
+      "rr": 0.1429,
+      "top5_ids": [
+        "authentication-skill.md:32",
+        "authentication-skill.md:64",
+        "authentication-skill.md:23",
+        "authentication-skill.md:31",
+        "authentication-skill.md:24"
+      ]
+    },
+    {
+      "id": 17,
+      "category": "factual",
+      "question": "What are the four long-context problems listed in 1_Overview.md?",
+      "rank": 3,
+      "rr": 0.3333,
+      "top5_ids": [
+        "1_Overview.md:0",
+        "3_Lost_in_the_middle.md:11",
+        "1_Overview.md:1",
+        "2_Attention_degradation.md:0",
+        "3_Lost_in_the_middle.md:1"
+      ]
+    },
+    {
+      "id": 18,
+      "category": "factual",
+      "question": "What happens during truncation when a conversation exceeds the context window?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "1_Overview.md:1",
+        "1_Overview.md:0",
+        "1_Overview.md:6",
+        "1_Overview.md:5",
+        "1_Overview.md:2"
+      ]
+    },
+    {
+      "id": 19,
+      "category": "factual",
+      "question": "What are the two Linux kernel mechanisms Docker uses to isolate containers?",
+      "rank": 2,
+      "rr": 0.5,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:5",
+        "Docker_Revision_Notes.md:4",
+        "Docker_Revision_Notes.md:3",
+        "Docker_Revision_Notes.md:25",
+        "Docker_Revision_Notes.md:7"
+      ]
+    },
+    {
+      "id": 20,
+      "category": "factual",
+      "question": "What is the difference between a Docker image and a container?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:5",
+        "Docker_Revision_Notes.md:25",
+        "Docker_Revision_Notes.md:3",
+        "Docker_Revision_Notes.md:4",
+        "Docker_Revision_Notes.md:22"
+      ]
+    },
+    {
+      "id": 21,
+      "category": "factual",
+      "question": "Does depends_on in Docker Compose wait until Postgres is ready to accept connections?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:15",
+        "Docker_Quick_Reference_1.md:4",
+        "Docker_Revision_Notes.md:18",
+        "Docker_Revision_Notes.md:12",
+        "Docker_Quick_Reference_1.md:5"
+      ]
+    },
+    {
+      "id": 22,
+      "category": "factual",
+      "question": "Which ports does MinIO expose for the S3 API and the web console in Docker Compose?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "MinIO_Revision_Notes.md:4",
+        "MinIO_Revision_Notes.md:7",
+        "MinIO_Revision_Notes.md:5",
+        "MinIO_Revision_Notes.md:3",
+        "MinIO_Revision_Notes.md:6"
+      ]
+    },
+    {
+      "id": 23,
+      "category": "factual",
+      "question": "What do you store in Postgres for an image uploaded to a private MinIO bucket?",
+      "rank": 2,
+      "rr": 0.5,
+      "top5_ids": [
+        "MinIO_Revision_Notes.md:0",
+        "MinIO_Revision_Notes.md:8",
+        "MinIO_Revision_Notes.md:13",
+        "MinIO_Revision_Notes.md:12",
+        "MinIO_Revision_Notes.md:11"
+      ]
+    },
+    {
+      "id": 24,
+      "category": "factual",
+      "question": "What must be configured in alembic/env.py so autogenerate sees your SQLAlchemy models?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "DB_Migrations_Alembic_Revision_Notes.md:3",
+        "DB_Migrations_Alembic_Revision_Notes.md:11",
+        "DB_Migrations_Alembic_Revision_Notes.md:4",
+        "DB_Migrations_Alembic_Revision_Notes.md:2",
+        "DB_Migrations_Alembic_Revision_Notes.md:5"
+      ]
+    },
+    {
+      "id": 25,
+      "category": "factual",
+      "question": "What is the difference between prefill and decode during LLM inference?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:0",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:28",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:4",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:5",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:34"
+      ]
+    },
+    {
+      "id": 26,
+      "category": "factual",
+      "question": "Why does the decode step stay around 7 ms when batching up to ~150 users?",
+      "rank": null,
+      "rr": 0.0,
+      "top5_ids": [
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:5",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:14",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:29",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:30",
+        "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:28"
+      ]
+    },
+    {
+      "id": 27,
+      "category": "factual",
+      "question": "What are the two sub-layers inside each Transformer encoder layer in Attention Is All You Need?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "attention.md:10",
+        "attention.md:11",
+        "attention.md:12",
+        "attention.md:19",
+        "attention.md:18"
+      ]
+    },
+    {
+      "id": 28,
+      "category": "factual",
+      "question": "What is the difference between docker run and docker start?",
+      "rank": 1,
+      "rr": 1.0,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:25",
+        "Docker_Revision_Notes.md:5",
+        "Docker_Quick_Reference_1.md:9",
+        "Docker_Revision_Notes.md:3",
+        "Docker_Revision_Notes.md:4"
+      ]
+    },
+    {
+      "id": 29,
+      "category": "multi_file",
+      "question": "What are the differences between attention degradation and lost in the middle?",
+      "rank": null,
+      "rr": 0.0,
+      "top5_ids": [
+        "2_Attention_degradation.md:0",
+        "2_Attention_degradation.md:4",
+        "2_Attention_degradation.md:9",
+        "1_Overview.md:2",
+        "2_Attention_degradation.md:3"
+      ]
+    },
+    {
+      "id": 30,
+      "category": "multi_file",
+      "question": "How do Postgres volumes in Docker work together with Alembic migrations?",
+      "rank": null,
+      "rr": 0.0,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:21",
+        "Docker_Quick_Reference_1.md:15",
+        "Docker_Revision_Notes.md:23",
+        "Docker_Revision_Notes.md:24",
+        "Docker_Revision_Notes.md:27"
+      ]
+    },
+    {
+      "id": 31,
+      "category": "multi_file",
+      "question": "Why does Docker layer caching keep uv sync fast during image rebuilds?",
+      "rank": 7,
+      "rr": 0.1429,
+      "top5_ids": [
+        "Docker_Revision_Notes.md:9",
+        "Docker_Revision_Notes.md:3",
+        "Docker_Revision_Notes.md:6",
+        "Docker_Quick_Reference_1.md:3",
+        "Docker_Revision_Notes.md:25"
+      ]
+    }
+  ]
+}

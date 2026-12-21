@@ -37,6 +37,26 @@ Ran 15 stress-test questions across 5 categories (`Working/day6/break_test.py`),
 
 ---
 
+## Day 7: Week 1 Retrieval Baseline (`Working/eval/questions.json`, `Working/eval/eval_retrieval.py`)
+
+**Corpus:** 10 `.md` files → **304 chunks** (`size=200`, `overlap=40`, fixed token windows, MiniLM-L6-v2).
+**Eval set:** 35 questions (`31` in-scope + `4` `out_of_scope` skipped during retrieval metrics), all expected snippets verified present in `Working/day3/chunks.jsonl`. Saved to `Working/eval/baseline_day7.json`.
+
+| Experiment | Chunks | hit@1 | hit@3 | hit@5 | hit@10 | MRR@10 |
+|---|---|---|---|---|---|---|
+| **Day 7 Baseline** (fixed 200/40, bi-encoder only) | 304 | **0.452** | **0.710** | **0.774** | **0.871** | **0.594** |
+
+**By category (baseline):**
+- `factual` (`n=12`): `hit@5 = 0.917` | `MRR@10 = 0.778`
+- `exact_command` (`n=6`): `hit@5 = 0.833` | `MRR@10 = 0.599`
+- `paraphrased` (`n=10`): `hit@5 = 0.800` | `MRR@10 = 0.533`
+- `multi_file` (`n=3`): `hit@5 = 0.000` | `MRR@10 = 0.048`
+
+**Top-5 misses (7/31):** `Q1` (rank 6), `Q16` (rank 7, `auto_error=False`), `Q31` (rank 7, multi-file), `Q7` (`>10`), `Q26` (`>10`), `Q29` (`>10`, multi-file), `Q30` (`>10`, multi-file).
+Notice the **+9.7% gap between `hit@5` (77.4%) and `hit@10` (87.1%)** — 3 of the 7 misses are already sitting at ranks 6–7, ready for Day 8 heading prefixes, Days 9–10 BM25/hybrid, and Day 11 cross-encoder reranking.
+
+---
+
 ## Ranked Week 2 Priorities (from this table)
 
 1. **Day 7 (next):** Turn these cases + 20–25 more into `eval/questions.json` and measure baseline `hit@k` and `MRR`.

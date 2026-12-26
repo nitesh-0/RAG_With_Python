@@ -133,20 +133,7 @@ def evaluate(questions, model, embeddings, chunks, ks=(1, 3, 5, 10), max_k=10):
     }
 
 
-def print_report(report):
-    n = report["n_in_scope"]
-    print(f"Eval questions (in-scope): {n} | Indexed chunks: {report['n_chunks']}")
-    print("\nOverall retrieval metrics:")
-    for name, value in report["metrics"].items():
-        print(f"  {name:<7}: {value:.3f}  ({value * 100:.1f}%)")
-    print(f"  {'MRR@10':<7}: {report['mrr@10']:.3f}")
-
-    print("\nBy category:")
-    for cat, stats in report["by_category"].items():
-        print(
-            f"  {cat:<15} n={stats['count']:<2} | "
-            f"hit@5={stats['hit@5']:.3f} | MRR@10={stats['mrr']:.3f}"
-        )
+def print_report(report):    
 
     print("\nMissed top-5:")
     misses = 0

@@ -44,7 +44,7 @@ Ran 15 stress-test questions across 5 categories (`Working/day6/break_test.py`),
 
 | Experiment | Chunks | hit@1 | hit@3 | hit@5 | hit@10 | MRR@10 |
 |---|---|---|---|---|---|---|
-| **Day 7 Baseline** (fixed 200/40, bi-encoder only) | 304 | **0.452** | **0.710** | **0.774** | **0.871** | **0.594** |
+| **Day 7 Baseline** (fixed 200/40, bi-encoder only) | 304 | **0.451** | **0.677** | **0.742** | **0.839** | **0.583** |
 
 **By category (baseline):**
 - `factual` (`n=12`): `hit@5 = 0.917` | `MRR@10 = 0.778`

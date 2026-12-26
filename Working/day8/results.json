@@ -490,16 +490,16 @@
     }
   },
   {
-    "name": "heading_recursive_200",
+    "name": "hr_200_source_heading",
     "chunk_stats": {
-      "n_chunks": 371,
-      "avg_tokens": 135.5,
+      "n_chunks": 417,
+      "avg_tokens": 148.9,
       "max_tokens": 200,
       "flags": {
-        "starts mid-sentence": 19,
+        "starts mid-sentence": 212,
         "cuts a code block": 20,
         "table rows without header": 0,
-        "ends with a heading": 2
+        "ends with a heading": 15
       },
       "broken_snippets": [
         {
@@ -511,29 +511,29 @@
     },
     "eval": {
       "n_in_scope": 31,
-      "n_chunks": 371,
+      "n_chunks": 417,
       "metrics": {
         "hit@1": 0.5161,
-        "hit@3": 0.7097,
-        "hit@5": 0.7419,
-        "hit@10": 0.8065
+        "hit@3": 0.7742,
+        "hit@5": 0.8387,
+        "hit@10": 0.871
       },
-      "mrr@10": 0.6196,
+      "mrr@10": 0.6412,
       "by_category": {
         "paraphrased": {
           "count": 10,
-          "hit@5": 0.7,
-          "mrr": 0.6625
+          "hit@5": 0.8,
+          "mrr": 0.6533
         },
         "exact_command": {
           "count": 6,
-          "hit@5": 0.8333,
-          "mrr": 0.5417
+          "hit@5": 1.0,
+          "mrr": 0.4778
         },
         "factual": {
           "count": 12,
-          "hit@5": 0.8333,
-          "mrr": 0.75
+          "hit@5": 0.9167,
+          "mrr": 0.8452
         },
         "multi_file": {
           "count": 3,
@@ -546,14 +546,14 @@
           "id": 1,
           "category": "paraphrased",
           "question": "How do I revert my most recent schema change?",
-          "rank": 8,
-          "rr": 0.125,
+          "rank": 3,
+          "rr": 0.3333,
           "top5_ids": [
             "DB_Migrations_Alembic_Revision_Notes.md:2",
-            "DB_Migrations_Alembic_Revision_Notes.md:20",
-            "authentication-skill.md:50",
-            "authentication-skill.md:10",
-            "DB_Migrations_Alembic_Revision_Notes.md:8"
+            "DB_Migrations_Alembic_Revision_Notes.md:23",
+            "DB_Migrations_Alembic_Revision_Notes.md:18",
+            "DB_Migrations_Alembic_Revision_Notes.md:3",
+            "DB_Migrations_Alembic_Revision_Notes.md:16"
           ]
         },
         {
@@ -563,11 +563,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "MinIO_Revision_Notes.md:12",
+            "MinIO_Revision_Notes.md:14",
             "MinIO_Revision_Notes.md:11",
-            "MinIO_Revision_Notes.md:9",
-            "Docker_Revision_Notes.md:25",
-            "Docker_Revision_Notes.md:14"
+            "Docker_Revision_Notes.md:14",
+            "MinIO_Revision_Notes.md:10",
+            "Docker_Quick_Reference_1.md:21"
           ]
         },
         {
@@ -577,11 +577,11 @@
           "rank": null,
           "rr": 0.0,
           "top5_ids": [
-            "3_Lost_in_the_middle.md:1",
-            "1_Overview.md:1",
-            "3_Lost_in_the_middle.md:13",
-            "2_Attention_degradation.md:1",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:40"
+            "3_Lost_in_the_middle.md:2",
+            "3_Lost_in_the_middle.md:6",
+            "1_Overview.md:6",
+            "3_Lost_in_the_middle.md:12",
+            "3_Lost_in_the_middle.md:1"
           ]
         },
         {
@@ -591,11 +591,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "Docker_Quick_Reference_1.md:20",
-            "Docker_Revision_Notes.md:32",
-            "Docker_Revision_Notes.md:24",
-            "Docker_Revision_Notes.md:18",
-            "Docker_Quick_Reference_1.md:21"
+            "Docker_Quick_Reference_1.md:21",
+            "Docker_Revision_Notes.md:26",
+            "Docker_Revision_Notes.md:33",
+            "Docker_Revision_Notes.md:25",
+            "Docker_Quick_Reference_1.md:6"
           ]
         },
         {
@@ -605,11 +605,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "DB_Migrations_Alembic_Revision_Notes.md:8",
-            "DB_Migrations_Alembic_Revision_Notes.md:17",
+            "DB_Migrations_Alembic_Revision_Notes.md:9",
+            "DB_Migrations_Alembic_Revision_Notes.md:7",
+            "DB_Migrations_Alembic_Revision_Notes.md:19",
             "DB_Migrations_Alembic_Revision_Notes.md:3",
-            "DB_Migrations_Alembic_Revision_Notes.md:6",
-            "DB_Migrations_Alembic_Revision_Notes.md:7"
+            "DB_Migrations_Alembic_Revision_Notes.md:8"
           ]
         },
         {
@@ -619,11 +619,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "attention.md:18",
-            "attention.md:16",
-            "2_Attention_degradation.md:12",
-            "attention.md:23",
-            "2_Attention_degradation.md:3"
+            "attention.md:21",
+            "2_Attention_degradation.md:3",
+            "attention.md:26",
+            "2_Attention_degradation.md:13",
+            "2_Attention_degradation.md:2"
           ]
         },
         {
@@ -633,11 +633,11 @@
           "rank": null,
           "rr": 0.0,
           "top5_ids": [
-            "2_Attention_degradation.md:1",
-            "1_Overview.md:5",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:7",
-            "2_Attention_degradation.md:4",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:18"
+            "2_Attention_degradation.md:3",
+            "2_Attention_degradation.md:7",
+            "2_Attention_degradation.md:9",
+            "2_Attention_degradation.md:2",
+            "2_Attention_degradation.md:4"
           ]
         },
         {
@@ -647,11 +647,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:42",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:36",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:14",
-            "authentication-skill.md:78",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:30"
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:47",
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:15",
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:2",
+            "3_Lost_in_the_middle.md:3",
+            "3_Lost_in_the_middle.md:4"
           ]
         },
         {
@@ -661,25 +661,25 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "MinIO_Revision_Notes.md:19",
-            "MinIO_Revision_Notes.md:6",
-            "MinIO_Revision_Notes.md:1",
-            "MinIO_Revision_Notes.md:10",
-            "MinIO_Revision_Notes.md:20"
+            "MinIO_Revision_Notes.md:21",
+            "MinIO_Revision_Notes.md:22",
+            "MinIO_Revision_Notes.md:8",
+            "MinIO_Revision_Notes.md:12",
+            "MinIO_Revision_Notes.md:1"
           ]
         },
         {
           "id": 10,
           "category": "paraphrased",
           "question": "How do we detect a stolen refresh token being played back after rotation?",
-          "rank": 2,
-          "rr": 0.5,
+          "rank": 5,
+          "rr": 0.2,
           "top5_ids": [
-            "authentication-skill.md:1",
-            "authentication-skill.md:94",
-            "authentication-skill.md:49",
-            "authentication-skill.md:5",
-            "authentication-skill.md:82"
+            "authentication-skill.md:95",
+            "authentication-skill.md:21",
+            "authentication-skill.md:90",
+            "authentication-skill.md:6",
+            "authentication-skill.md:106"
           ]
         },
         {
@@ -689,25 +689,25 @@
           "rank": 2,
           "rr": 0.5,
           "top5_ids": [
-            "DB_Migrations_Alembic_Revision_Notes.md:21",
-            "DB_Migrations_Alembic_Revision_Notes.md:16",
+            "DB_Migrations_Alembic_Revision_Notes.md:24",
+            "DB_Migrations_Alembic_Revision_Notes.md:18",
+            "DB_Migrations_Alembic_Revision_Notes.md:5",
             "DB_Migrations_Alembic_Revision_Notes.md:17",
-            "DB_Migrations_Alembic_Revision_Notes.md:4",
-            "DB_Migrations_Alembic_Revision_Notes.md:19"
+            "DB_Migrations_Alembic_Revision_Notes.md:12"
           ]
         },
         {
           "id": 12,
           "category": "exact_command",
           "question": "What does docker compose down -v delete vs docker compose down?",
-          "rank": 1,
-          "rr": 1.0,
+          "rank": 2,
+          "rr": 0.5,
           "top5_ids": [
-            "Docker_Quick_Reference_1.md:16",
-            "Docker_Quick_Reference_1.md:22",
-            "Docker_Revision_Notes.md:18",
-            "Docker_Quick_Reference_1.md:13",
-            "Docker_Quick_Reference_1.md:8"
+            "Docker_Revision_Notes.md:20",
+            "Docker_Quick_Reference_1.md:17",
+            "Docker_Revision_Notes.md:28",
+            "Docker_Revision_Notes.md:32",
+            "Docker_Revision_Notes.md:18"
           ]
         },
         {
@@ -717,67 +717,67 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "authentication-skill.md:67",
-            "authentication-skill.md:3",
-            "authentication-skill.md:90",
-            "authentication-skill.md:98",
-            "authentication-skill.md:26"
+            "authentication-skill.md:76",
+            "authentication-skill.md:4",
+            "authentication-skill.md:11",
+            "authentication-skill.md:105",
+            "authentication-skill.md:106"
           ]
         },
         {
           "id": 14,
           "category": "exact_command",
           "question": "What does uv run alembic current show?",
-          "rank": 2,
-          "rr": 0.5,
+          "rank": 3,
+          "rr": 0.3333,
           "top5_ids": [
-            "DB_Migrations_Alembic_Revision_Notes.md:21",
-            "DB_Migrations_Alembic_Revision_Notes.md:17",
-            "DB_Migrations_Alembic_Revision_Notes.md:4",
-            "DB_Migrations_Alembic_Revision_Notes.md:6",
-            "DB_Migrations_Alembic_Revision_Notes.md:11"
+            "DB_Migrations_Alembic_Revision_Notes.md:24",
+            "DB_Migrations_Alembic_Revision_Notes.md:5",
+            "DB_Migrations_Alembic_Revision_Notes.md:19",
+            "DB_Migrations_Alembic_Revision_Notes.md:12",
+            "DB_Migrations_Alembic_Revision_Notes.md:18"
           ]
         },
         {
           "id": 15,
           "category": "exact_command",
           "question": "What does docker volume rm pgdata do?",
-          "rank": 4,
-          "rr": 0.25,
+          "rank": 5,
+          "rr": 0.2,
           "top5_ids": [
-            "Docker_Revision_Notes.md:24",
-            "Docker_Quick_Reference_1.md:19",
+            "Docker_Revision_Notes.md:26",
             "Docker_Quick_Reference_1.md:20",
-            "Docker_Revision_Notes.md:27",
-            "Docker_Quick_Reference_1.md:21"
+            "Docker_Revision_Notes.md:30",
+            "Docker_Revision_Notes.md:25",
+            "Docker_Revision_Notes.md:28"
           ]
         },
         {
           "id": 16,
           "category": "exact_command",
           "question": "Why does HTTPBearer use auto_error=False in app/core/dependencies.py?",
-          "rank": null,
-          "rr": 0.0,
+          "rank": 3,
+          "rr": 0.3333,
           "top5_ids": [
+            "authentication-skill.md:44",
             "authentication-skill.md:42",
-            "authentication-skill.md:29",
-            "authentication-skill.md:38",
-            "authentication-skill.md:62",
-            "authentication-skill.md:75"
+            "authentication-skill.md:48",
+            "authentication-skill.md:76",
+            "authentication-skill.md:32"
           ]
         },
         {
           "id": 17,
           "category": "factual",
           "question": "What are the four long-context problems listed in 1_Overview.md?",
-          "rank": 6,
-          "rr": 0.1667,
+          "rank": 2,
+          "rr": 0.5,
           "top5_ids": [
-            "3_Lost_in_the_middle.md:2",
-            "1_Overview.md:0",
-            "2_Attention_degradation.md:1",
-            "3_Lost_in_the_middle.md:13",
-            "1_Overview.md:1"
+            "1_Overview.md:3",
+            "1_Overview.md:7",
+            "1_Overview.md:8",
+            "1_Overview.md:10",
+            "2_Attention_degradation.md:1"
           ]
         },
         {
@@ -789,23 +789,23 @@
           "top5_ids": [
             "1_Overview.md:4",
             "1_Overview.md:1",
-            "1_Overview.md:2",
             "1_Overview.md:10",
-            "3_Lost_in_the_middle.md:2"
+            "1_Overview.md:2",
+            "1_Overview.md:7"
           ]
         },
         {
           "id": 19,
           "category": "factual",
           "question": "What are the two Linux kernel mechanisms Docker uses to isolate containers?",
-          "rank": 2,
-          "rr": 0.5,
+          "rank": 1,
+          "rr": 1.0,
           "top5_ids": [
-            "Docker_Revision_Notes.md:7",
             "Docker_Revision_Notes.md:5",
+            "Docker_Revision_Notes.md:7",
             "Docker_Revision_Notes.md:6",
             "Docker_Revision_Notes.md:4",
-            "Docker_Revision_Notes.md:10"
+            "Docker_Revision_Notes.md:31"
           ]
         },
         {
@@ -816,10 +816,10 @@
           "rr": 1.0,
           "top5_ids": [
             "Docker_Revision_Notes.md:7",
-            "Docker_Revision_Notes.md:30",
             "Docker_Revision_Notes.md:8",
-            "Docker_Revision_Notes.md:10",
-            "Docker_Quick_Reference_1.md:0"
+            "Docker_Revision_Notes.md:31",
+            "Docker_Revision_Notes.md:32",
+            "Docker_Revision_Notes.md:6"
           ]
         },
         {
@@ -829,11 +829,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "Docker_Revision_Notes.md:18",
-            "Docker_Revision_Notes.md:16",
+            "Docker_Revision_Notes.md:19",
             "Docker_Quick_Reference_1.md:6",
+            "Docker_Quick_Reference_1.md:16",
             "Docker_Revision_Notes.md:14",
-            "Docker_Revision_Notes.md:21"
+            "Docker_Revision_Notes.md:17"
           ]
         },
         {
@@ -843,39 +843,39 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "MinIO_Revision_Notes.md:7",
-            "MinIO_Revision_Notes.md:6",
-            "MinIO_Revision_Notes.md:1",
             "MinIO_Revision_Notes.md:9",
-            "MinIO_Revision_Notes.md:5"
+            "MinIO_Revision_Notes.md:11",
+            "MinIO_Revision_Notes.md:8",
+            "MinIO_Revision_Notes.md:1",
+            "MinIO_Revision_Notes.md:7"
           ]
         },
         {
           "id": 23,
           "category": "factual",
           "question": "What do you store in Postgres for an image uploaded to a private MinIO bucket?",
-          "rank": 3,
-          "rr": 0.3333,
+          "rank": 7,
+          "rr": 0.1429,
           "top5_ids": [
-            "MinIO_Revision_Notes.md:16",
+            "MinIO_Revision_Notes.md:18",
+            "MinIO_Revision_Notes.md:17",
             "MinIO_Revision_Notes.md:14",
-            "MinIO_Revision_Notes.md:11",
-            "MinIO_Revision_Notes.md:12",
-            "MinIO_Revision_Notes.md:8"
+            "MinIO_Revision_Notes.md:2",
+            "MinIO_Revision_Notes.md:12"
           ]
         },
         {
           "id": 24,
           "category": "factual",
           "question": "What must be configured in alembic/env.py so autogenerate sees your SQLAlchemy models?",
-          "rank": 1,
-          "rr": 1.0,
+          "rank": 2,
+          "rr": 0.5,
           "top5_ids": [
-            "DB_Migrations_Alembic_Revision_Notes.md:5",
-            "DB_Migrations_Alembic_Revision_Notes.md:15",
+            "DB_Migrations_Alembic_Revision_Notes.md:6",
             "DB_Migrations_Alembic_Revision_Notes.md:7",
-            "DB_Migrations_Alembic_Revision_Notes.md:9",
-            "DB_Migrations_Alembic_Revision_Notes.md:6"
+            "DB_Migrations_Alembic_Revision_Notes.md:8",
+            "DB_Migrations_Alembic_Revision_Notes.md:16",
+            "DB_Migrations_Alembic_Revision_Notes.md:10"
           ]
         },
         {
@@ -885,25 +885,25 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:1",
             "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:0",
             "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:43",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:1",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:8",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:46"
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:51",
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:9"
           ]
         },
         {
           "id": 26,
           "category": "factual",
           "question": "Why does the decode step stay around 7 ms when batching up to ~150 users?",
-          "rank": null,
-          "rr": 0.0,
+          "rank": 1,
+          "rr": 1.0,
           "top5_ids": [
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:9",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:37",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:11",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:22",
-            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:30"
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:29",
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:28",
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:26",
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:10",
+            "LLM_Inference_Prefill_Decode_Batching_Latency_and_Cost.md:25"
           ]
         },
         {
@@ -913,11 +913,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
+            "attention.md:15",
+            "attention.md:16",
+            "attention.md:14",
             "attention.md:13",
-            "attention.md:22",
-            "attention.md:12",
-            "attention.md:24",
-            "attention.md:14"
+            "attention.md:27"
           ]
         },
         {
@@ -927,11 +927,11 @@
           "rank": 1,
           "rr": 1.0,
           "top5_ids": [
-            "Docker_Revision_Notes.md:30",
-            "Docker_Revision_Notes.md:7",
-            "Docker_Quick_Reference_1.md:22",
+            "Docker_Revision_Notes.md:32",
+            "Docker_Revision_Notes.md:34",
+            "Docker_Revision_Notes.md:31",
             "Docker_Revision_Notes.md:6",
-            "Docker_Revision_Notes.md:15"
+            "Docker_Revision_Notes.md:7"
           ]
         },
         {
@@ -942,10 +942,10 @@
           "rr": 0.0,
           "top5_ids": [
             "2_Attention_degradation.md:0",
-            "1_Overview.md:5",
+            "2_Attention_degradation.md:12",
             "2_Attention_degradation.md:1",
-            "attention.md:80",
-            "2_Attention_degradation.md:4"
+            "2_Attention_degradation.md:4",
+            "2_Attention_degradation.md:13"
           ]
         },
         {
@@ -955,11 +955,11 @@
           "rank": null,
           "rr": 0.0,
           "top5_ids": [
-            "Docker_Revision_Notes.md:25",
-            "Docker_Quick_Reference_1.md:20",
-            "Docker_Revision_Notes.md:18",
-            "Docker_Revision_Notes.md:32",
-            "Docker_Revision_Notes.md:1"
+            "Docker_Revision_Notes.md:26",
+            "Docker_Revision_Notes.md:30",
+            "Docker_Revision_Notes.md:33",
+            "Docker_Quick_Reference_1.md:21",
+            "Docker_Revision_Notes.md:19"
           ]
         },
         {
@@ -970,9 +970,9 @@
           "rr": 0.3333,
           "top5_ids": [
             "Docker_Revision_Notes.md:12",
-            "Docker_Revision_Notes.md:8",
+            "Docker_Revision_Notes.md:13",
             "Docker_Quick_Reference_1.md:2",
-            "Docker_Quick_Reference_1.md:24",
+            "Docker_Revision_Notes.md:8",
             "Docker_Revision_Notes.md:7"
           ]
         }
@@ -980,22 +980,29 @@
     },
     "diff_vs_baseline": {
       "entered_top5": [
+        "Q1 (6->3)",
+        "Q16 (7->3)",
+        "Q26 (None->1)",
         "Q31 (7->3)"
       ],
       "left_top5": [
-        "Q17 (3->6)"
+        "Q23 (2->7)"
       ],
       "all_rank_moves": [
-        "Q1: 6 -> 8",
+        "Q1: 6 -> 3",
         "Q2: 2 -> 1",
         "Q5: 3 -> 1",
         "Q9: 2 -> 1",
+        "Q10: 2 -> 5",
         "Q11: 1 -> 2",
-        "Q14: 4 -> 2",
-        "Q15: 5 -> 4",
-        "Q16: 7 -> None",
-        "Q17: 3 -> 6",
-        "Q23: 2 -> 3",
+        "Q12: 1 -> 2",
+        "Q14: 4 -> 3",
+        "Q16: 7 -> 3",
+        "Q17: 3 -> 2",
+        "Q19: 2 -> 1",
+        "Q23: 2 -> 7",
+        "Q24: 1 -> 2",
+        "Q26: None -> 1",
         "Q31: 7 -> 3"
       ]
     }

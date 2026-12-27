@@ -61,7 +61,13 @@ def question_match_rank(hits, expected_list):
 
 
 # --- 2. Evaluate retrieval --------------------------------------------------
-def evaluate(questions, model, embeddings, chunks, ks=(1, 3, 5, 10), max_k=10):
+def evaluate(questions, model=None, embeddings=None, chunks=None, ks=(1, 3, 5, 10), max_k=10, search_fn=None):
+    """Score any retriever over in-scope questions with hit@k and MRR.
+    Pass search_fn(query, k) directly, or pass (model, embeddings, chunks) for vector search.
+    """
+    if search_fn is None:
+        search_fn = lambda q, k: search_quiet(q, model, embeddings, chunks, k=k)  # noqa: E731
+
     in_scope = []
     for q in questions:
         if q["category"] != "out_of_scope":
@@ -76,7 +82,7 @@ def evaluate(questions, model, embeddings, chunks, ks=(1, 3, 5, 10), max_k=10):
     details = []
 
     for q in in_scope:
-        hits = search_quiet(q["question"], model, embeddings, chunks, k=max_k)
+        hits = search_fn(q["question"], max_k)
         rank = question_match_rank(hits, q["expected"])
 
         for k in ks:
@@ -107,6 +113,7 @@ def evaluate(questions, model, embeddings, chunks, ks=(1, 3, 5, 10), max_k=10):
             "question": q["question"],
             "rank": rank,
             "rr": round(rr, 4),
+            "top1_score": round(hits[0][0], 4) if hits else 0.0,
             "top5_ids": top_ids,
         })
 
@@ -125,7 +132,7 @@ def evaluate(questions, model, embeddings, chunks, ks=(1, 3, 5, 10), max_k=10):
 
     return {
         "n_in_scope": n,
-        "n_chunks": len(chunks),
+        "n_chunks": len(chunks) if chunks is not None else None,
         "metrics": hit_rates,
         "mrr@10": round(rr_sum / n, 4),
         "by_category": category_summary,

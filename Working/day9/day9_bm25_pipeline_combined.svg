@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3000" viewBox="0 0 1200 3000">
+<defs>
+  <style>
+    .title{font:700 34px Arial,sans-serif;fill:#f1f1f1}
+    .stage{font:500 19px Arial,sans-serif}
+    .blue{fill:#55aaff}.green{fill:#27c76f}
+    .head{font:600 25px Arial,sans-serif;fill:#eeeeee}
+    .code{font:500 22px 'DejaVu Sans Mono',monospace;fill:#e4e4e4}
+    .desc{font:400 18px Arial,sans-serif;fill:#bdbdbd}
+    .arrow{font:400 28px Arial,sans-serif;fill:#d6d6d6}
+    .success{font:600 24px Arial,sans-serif;fill:#ededed}
+  </style>
+</defs>
+<rect width="1200" height="3000" fill="#000"/>
+<rect x="22" y="20" width="1156" height="2955" rx="22" fill="none" stroke="#303030" stroke-width="2"/>
+
+<text x="55" y="78" class="title">Your complete Day 9 BM25 pipeline</text>
+
+<!-- Stage 1 -->
+<rect x="55" y="115" width="270" height="34" rx="17" fill="#071b2e"/>
+<text x="72" y="139" class="stage blue">Stage 1 · Data preparation</text>
+
+<text x="55" y="205" class="head">Original documents</text>
+<rect x="55" y="230" width="270" height="34" rx="5" fill="#242424"/>
+<text x="65" y="255" class="code">docs = load_docs()</text>
+<text x="55" y="295" class="desc">Output: list of loaded document dictionaries.</text>
+<text x="58" y="350" class="arrow">↓</text>
+
+<text x="55" y="415" class="head">Chunking</text>
+<rect x="55" y="440" width="710" height="34" rx="5" fill="#242424"/>
+<text x="65" y="465" class="code">chunk_heading_recursive_all(docs, max_tokens=200)</text>
+<text x="55" y="505" class="desc">Output: list of 417 chunk dictionaries in your experiment.</text>
+<text x="58" y="560" class="arrow">↓</text>
+
+<!-- Stage 2 -->
+<rect x="55" y="600" width="300" height="34" rx="17" fill="#071b2e"/>
+<text x="72" y="624" class="stage blue">Stage 2 · Index construction</text>
+
+<text x="55" y="690" class="head">BM25Index(chunks)</text>
+<text x="55" y="730" class="desc">Calls __init__().</text>
+<text x="58" y="785" class="arrow">↓</text>
+
+<text x="55" y="850" class="head">Tokenization</text>
+<rect x="55" y="875" width="355" height="34" rx="5" fill="#242424"/>
+<text x="65" y="900" class="code">tokenize(c["text"])</text>
+<text x="430" y="900" class="desc">for every chunk.</text>
+<text x="55" y="945" class="desc">Output: list of token lists.</text>
+<text x="58" y="1000" class="arrow">↓</text>
+
+<text x="55" y="1065" class="head">BM25Okapi initialization</text>
+<rect x="55" y="1090" width="625" height="34" rx="5" fill="#242424"/>
+<text x="65" y="1115" class="code">BM25Okapi(tokenized_corpus, k1=1.5, b=0.75)</text>
+<text x="55" y="1160" class="desc">Calculates and stores TF, DF, IDF, lengths and average length.</text>
+
+<!-- Index ready -->
+<rect x="55" y="1200" width="1090" height="70" rx="13" fill="#002216"/>
+<circle cx="82" cy="1235" r="11" fill="#10bd65"/>
+<path d="M76 1235 l4 4 l8 -9" fill="none" stroke="#002216" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="1244" class="success">Index ready</text>
+
+<!-- divider -->
+<line x1="55" y1="1310" x2="1145" y2="1310" stroke="#262626" stroke-width="2"/>
+
+<!-- Stage 3 -->
+<rect x="55" y="1360" width="310" height="34" rx="17" fill="#052318"/>
+<text x="72" y="1384" class="stage green">Stage 3 · Query-time retrieval</text>
+
+<text x="55" y="1460" class="head">Incoming query</text>
+<rect x="55" y="1485" width="665" height="34" rx="5" fill="#242424"/>
+<text x="65" y="1510" class="code">"What does docker compose down -v delete?"</text>
+<text x="58" y="1570" class="arrow">↓</text>
+
+<text x="55" y="1635" class="head">Query tokenization</text>
+<rect x="55" y="1660" width="420" height="34" rx="5" fill="#242424"/>
+<text x="65" y="1685" class="code">q_tokens = tokenize(query)</text>
+<text x="58" y="1745" class="arrow">↓</text>
+
+<text x="55" y="1810" class="head">BM25 scoring</text>
+<rect x="55" y="1835" width="650" height="34" rx="5" fill="#242424"/>
+<text x="65" y="1860" class="code">scores = self.bm25.get_scores(q_tokens)</text>
+<text x="55" y="1905" class="desc">One score for every chunk.</text>
+<text x="58" y="1965" class="arrow">↓</text>
+
+<text x="55" y="2030" class="head">Ranking</text>
+<rect x="55" y="2055" width="420" height="34" rx="5" fill="#242424"/>
+<text x="65" y="2080" class="code">np.argsort(scores)[::-1][:k]</text>
+<text x="55" y="2125" class="desc">Get the indices of the highest-scoring chunks.</text>
+<text x="58" y="2185" class="arrow">↓</text>
+
+<text x="55" y="2250" class="head">Result construction</text>
+<rect x="55" y="2275" width="650" height="34" rx="5" fill="#242424"/>
+<text x="65" y="2300" class="code">(float(scores[idx]), self.chunks[idx])</text>
+<text x="58" y="2360" class="arrow">↓</text>
+
+<rect x="55" y="2410" width="1090" height="70" rx="13" fill="#002216"/>
+<circle cx="82" cy="2445" r="11" fill="#10bd65"/>
+<path d="M76 2445 l4 4 l8 -9" fill="none" stroke="#002216" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="2454" class="success">Return top K chunks</text>
+
+</svg>

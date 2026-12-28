@@ -113,11 +113,11 @@ if __name__ == "__main__":
     questions = json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
     print(f"Loaded {len(docs)} docs -> {len(chunks)} chunks | {len(questions)} questions")
 
-    # Build vector index in memory (same Day 8 winning chunks).
+    # Build vector index in memory (same Day 8 winning chunks)
     model = SentenceTransformer(MODEL_NAME)
     embeddings = embed_chunks(chunks, model, batch_size=32)
 
-    # Build BM25 index over the exact same chunks.
+    # Build BM25 index over the exact same chunks
     bm25_index = BM25Index(chunks, k1=1.5, b=0.75)
 
     vec_res = evaluate(questions, model=model, embeddings=embeddings, chunks=chunks, ks=(1, 3, 5, 10), max_k=10)

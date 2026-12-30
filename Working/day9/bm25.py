@@ -1,5 +1,4 @@
 """Day 9: BM25 keyword search over chunks using rank_bm25.
-
 Uses a code/CLI-aware regex tokenizer (not MiniLM WordPiece) so exact tokens
 like 'session_revoked_suspicious', 'auto_error', '-v', and '-1' stay intact.
 """
